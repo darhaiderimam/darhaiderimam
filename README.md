@@ -5,12 +5,13 @@
 <h3 align="center">Creative Operator & Builder · AI Automation, Operations & Digital Marketing</h3>
 
 <p align="center">
-  I turn complex operations into working systems, workflows, and digital products — deterministic QA gates, tracking hygiene, template compliance, and client reporting.
+  I sit between the brief and the launch — shaping creative direction through <a href="https://hydar.co/">HYDAR</a>, and shipping the ops systems that keep that work measurable, compliant, and on time.
 </p>
 
 <p align="center">
   <a href="https://github.com/darhaiderimam?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"></a>
-  <a href="#-architecture"><img src="https://img.shields.io/badge/Architecture-How_it_works-0f766e?style=for-the-badge" alt="Architecture"></a>  
+  <a href="#-how-i-work"><img src="https://img.shields.io/badge/How_I_work-Process-0f766e?style=for-the-badge" alt="How I work"></a>
+  <a href="#-areas-of-expertise"><img src="https://img.shields.io/badge/Expertise-What_I_do-555555?style=for-the-badge" alt="Expertise"></a>
   <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contact"></a>
 </p>
 
@@ -18,91 +19,86 @@
 
 ## 👨‍💻 About me
 
-I'm Haider — Creative Operator & Builder behind [HYDAR](https://hydar.co/): **you brief, we build**. I turn marketing operations into systems that verify, route, and report — so creative work ships clean, fast, and on-brief.
+I'm **Haider** — the person behind [HYDAR](https://hydar.co/) and the tools in this GitHub.
 
-- 🎯 Deterministic gates for briefs, templates and tracking — not fuzzy LLM grading
-- 🧩 Stacks by job: **Next.js / React** for ops UIs, **Python / FastAPI** for QA APIs, **PHP** where it still fits
-- 🐳 Packaged with **Docker Compose** so every repo starts the same way
-- ✅ Covered by automated tests (**Vitest** / **pytest** / **PHPUnit**) on **GitHub Actions**
-- 📘 Documented with **OpenAPI** wherever there is an API
+At HYDAR, clients brief us and we build: strategy when the idea still needs a spine, design when the brand needs form, video when it needs motion. Most jobs need one of those. The messy ones need all three.
+
+Here, I publish the other half of that job — small, serious ops products that sit around the creative loop:
+
+- catch a weak brief **before** spend goes live  
+- keep UTM and ads CSV hygiene honest  
+- route leads without drowning in spam  
+- gate WhatsApp/email templates for compliance  
+- turn campaign CSVs into client-ready report packs  
+
+Same standard either way: clear brief in, finished work out — creative on HYDAR, systems on GitHub.
 
 ---
 
-## 🏗️ Architecture
+## 🏗️ How I work
 
-How the work is structured — from [HYDAR](https://hydar.co/):
-
-> **Strategy decides what to make. Design gives it form. Video gives it motion.**  
-> Most briefs need one. Some need all three.
+HYDAR’s spine is simple. I don’t paste the website here — I work from it:
 
 ```mermaid
 flowchart LR
-  B[You brief us] --> W[We build]
-  W --> S[Strategy]
-  W --> D[Design]
-  W --> V[Video]
-  S --> F[Finished work]
-  D --> F
-  V --> F
+  brief[Brief] --> build[Build]
+  build --> strategy[Strategy]
+  build --> design[Design]
+  build --> video[Video]
+  strategy --> ship[Ship]
+  design --> ship
+  video --> ship
+  ship --> ops[Ops tooling]
+  ops --> ship
 ```
 
-| Layer | What it does |
+| Layer | What I actually do with it |
 |---|---|
-| **Strategy** | Creative direction, campaign concepts, messaging and launch thinking — what is actually worth making before anyone opens a file |
-| **Design** | Campaign identities, ad creative, social systems, launch assets and brand applications that work across every placement |
-| **Video** | Brand films, launch films, advertising creative, short-form and motion — made to be watched to the end |
-
-**Delivery loop**
-
-1. **You brief us** — strategy, footage, brand guidelines; the clearer the brief, the faster we move  
-2. **We build it** — Focus (one capability), Build (campaigns/launches), or Partner (ongoing Strategy + Design + Video)  
-3. **You get finished work** — fast, consistent, built to your brief and deadline  
-
-Ops tooling I publish sits around that loop: brief QA, tracking hygiene, lead routing, template compliance, and client reporting — so creative output stays measurable and shippable.
-
- 
----
-
-## 🛠️ Tech Stack
-
-| Area | Tools |
-|---|---|
-| **Frontend / full-stack** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) |
-| **APIs** | ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white) |
-| **Data** | ![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white) |
-| **Testing** | ![Vitest](https://img.shields.io/badge/Vitest-6e9f18?style=flat-square&logo=vitest&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white) ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat-square&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6ba539?style=flat-square&logo=openapiinitiative&logoColor=white) |
+| **Strategy** | Decide what’s worth making — message, offer, launch shape — before anyone opens Figma or Premiere |
+| **Design** | Identities, ads, social systems, launch kits that survive every placement, not just the moodboard |
+| **Video** | Brand and launch films, short-form, motion cut to be watched through, not scrolled past |
+| **Ops systems** | The GitHub side: gates, routers, auditors, reporters so creative output stays shippable |
 
 ---
 
-## 🧭 How I Build
+## 🎯 Areas of expertise
 
-- **One-command setup:** `docker compose up` and the project runs
-- **Tested:** core logic covered by automated tests on every push
-- **Documented:** clear README, OpenAPI and example inputs in every repo
-- **Ops-first:** tools that verify, route and report — not demos for demos' sake
-- **Small commits, clear history:** every change is easy to follow
+Not a shopping list of logos — what I actually own end-to-end:
 
----
-
-## 📊 Languages & frameworks
+| Expertise | How it shows up | Tools I reach for |
+|---|---|---|
+| **Creative direction & launch systems** | Brief → concept → assets → ship, under the HYDAR model | Strategy, design ops, motion workflows |
+| **Marketing ops & QA gates** | Deterministic Pass / Fix / Block checks for briefs, templates, tracking | ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) |
+| **Ops UIs & intake flows** | Builders, auditors, lead forms that marketers can actually use | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) |
+| **Reporting & data hygiene** | CSV → KPIs → client-ready packs; spam-safe routing | ![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white) |
+| **Ship discipline** | One-command local runs, tests on every push, OpenAPI where there’s an API | ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white) ![Vitest](https://img.shields.io/badge/Vitest-6e9f18?style=flat-square&logo=vitest&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js">
   <img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=61dafb" alt="React">
   <img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
+  <img src="https://img.shields.io/badge/PHP-777bb4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
 </p>
+
+---
+
+## 🧭 Build habits
+
+- `docker compose up` — if it needs a wiki to start, it isn’t done  
+- Tests on push (Vitest / pytest / PHPUnit) — opinions are cheap, regressions aren’t  
+- OpenAPI + example inputs in every API repo  
+- Prefer small tools that verify, route, and report over demos that only look busy  
 
 ---
 
 ## 🤝 Let's Connect
 
-Open to collaborations, agency tooling work and interesting marketing-ops systems.
+Open to collaborations, agency tooling, and marketing-ops systems that have to survive a real launch calendar — not just a screenshot.
 
 [![GitHub](https://img.shields.io/badge/GitHub-darhaiderimam-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/darhaiderimam)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-darhaiderimam-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/darhaiderimam)
+[![HYDAR](https://img.shields.io/badge/HYDAR-hydar.co-0f766e?style=for-the-badge)](https://hydar.co/)
 
-<p align="center"><sub>⭐ If something here is useful to you, a star on a repo means a lot.</sub></p>
+<p align="center"><sub>⭐ If a repo here saves you an hour on a launch, a star helps more than you think.</sub></p>
