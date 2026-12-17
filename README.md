@@ -62,6 +62,8 @@ flowchart LR
 
 Ops tooling I publish sits around that loop: brief QA, tracking hygiene, lead routing, template compliance, and client reporting — so creative output stays measurable and shippable.
 
+**Flagship repos:** [briefcheck](https://github.com/darhaiderimam/briefcheck) · [utmkit](https://github.com/darhaiderimam/utmkit) · [leadroute](https://github.com/darhaiderimam/leadroute) · [template-guard](https://github.com/darhaiderimam/template-guard) · [reportpack](https://github.com/darhaiderimam/reportpack)
+
 ---
 
 ## 🛠️ Tech Stack
