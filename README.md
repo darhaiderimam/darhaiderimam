@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Haider Imam Creative Studio Banner.png" alt="darhaiderimam: Creative Operator & Builder — AI automation, operations and digital marketing systems" width="100%">
+  <img src="github-banner.png" alt="Turning complex operations into working systems — Creative Operator & Builder" width="100%">
 </p>
 
 <h3 align="center">Creative Operator & Builder · AI Automation, Operations & Digital Marketing</h3>
