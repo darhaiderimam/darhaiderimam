@@ -23,8 +23,9 @@
 I'm Haider — Creative Operator & Builder behind [HYDAR](https://hydar.co/): **you brief, we build**. I turn marketing operations into systems that verify, route, and report — so creative work ships clean, fast, and on-brief.
 
 - 🎯 Deterministic gates for briefs, templates and tracking — not fuzzy LLM grading
-- 🐳 Packaged with **Docker Compose** (PHP-FPM, Nginx, Redis where needed)
-- ✅ Covered by **PHPUnit** and shipped through **GitHub Actions** CI
+- 🧩 Stacks by job: **Next.js / React** for ops UIs, **Python / FastAPI** for QA APIs, **PHP** where it still fits
+- 🐳 Packaged with **Docker Compose** so every repo starts the same way
+- ✅ Covered by automated tests (**Vitest** / **pytest** / **PHPUnit**) on **GitHub Actions**
 - 📘 Documented with **OpenAPI** wherever there is an API
 
 ---
@@ -67,10 +68,11 @@ Ops tooling I publish sits around that loop: brief QA, tracking hygiene, lead ro
 
 | Area | Tools |
 |---|---|
-| **Backend** | ![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white) ![Composer](https://img.shields.io/badge/Composer-885630?style=flat-square&logo=composer&logoColor=white) |
-| **Data** | ![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-0f80cc?style=flat-square&logo=sqlite&logoColor=white) |
-| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white) ![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white) |
-| **APIs & Testing** | ![OpenAPI](https://img.shields.io/badge/OpenAPI-6ba539?style=flat-square&logo=openapiinitiative&logoColor=white) ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat-square&logoColor=white) |
+| **Frontend / full-stack** | ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React-61dafb?style=flat-square&logo=react&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logo=typescript&logoColor=white) |
+| **APIs** | ![Python](https://img.shields.io/badge/Python-3776ab?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777bb4?style=flat-square&logo=php&logoColor=white) |
+| **Data** | ![Redis](https://img.shields.io/badge/Redis-dc382d?style=flat-square&logo=redis&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479a1?style=flat-square&logo=mysql&logoColor=white) |
+| **DevOps** | ![Docker](https://img.shields.io/badge/Docker-2496ed?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-24292f?style=flat-square&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/Git-f05032?style=flat-square&logo=git&logoColor=white) |
+| **Testing** | ![Vitest](https://img.shields.io/badge/Vitest-6e9f18?style=flat-square&logo=vitest&logoColor=white) ![pytest](https://img.shields.io/badge/pytest-0a9edc?style=flat-square&logo=pytest&logoColor=white) ![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=flat-square&logoColor=white) ![OpenAPI](https://img.shields.io/badge/OpenAPI-6ba539?style=flat-square&logo=openapiinitiative&logoColor=white) |
 
 ---
 
