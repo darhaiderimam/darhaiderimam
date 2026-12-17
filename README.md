@@ -5,7 +5,7 @@
 <h3 align="center">Creative Operator & Builder · AI Automation, Operations & Digital Marketing</h3>
 
 <p align="center">
-  I turn complex operations into working systems, workflows, and digital products.
+  I build the systems behind modern creative and marketing operations.
 </p>
 
 <p align="center">
@@ -20,11 +20,9 @@
 
 I'm Haider — Creative Operator & Builder behind [HYDAR](https://hydar.co/).
 
-HYDAR is a creative studio focused on strategy, design, and video for brands and campaigns. Parallel to that practice, I design and ship operational systems for digital marketing: automation, workflow tooling, QA gates, tracking hygiene, lead routing, and reporting.
+I build the systems behind modern creative and marketing operations.
 
-The work sits at the intersection of creative delivery and operations. Strategy defines what should be made; design and video give it form and motion; systems ensure launches stay compliant, measurable, and executable at scale.
-
-In short: complex marketing and creative operations, translated into reliable workflows and digital products.
+Through [HYDAR](https://hydar.co/), I bring strategy, design, and video together. Alongside that, I develop software, automation, and operational tools that help businesses manage, validate, and deliver their marketing work more efficiently.
 
 ---
 
@@ -32,25 +30,17 @@ In short: complex marketing and creative operations, translated into reliable wo
 
 ```mermaid
 flowchart TB
-  role[Creative Operator and Builder]
-  role --> creative[Digital Marketing and Creative]
-  role --> ops[AI Automation and Operations]
-
-  creative --> hydar[HYDAR]
+  hydar["HYDAR<br/>Creative services"]
   hydar --> strategy[Strategy]
   hydar --> design[Design]
   hydar --> video[Video]
 
-  ops --> systems[Working systems]
-  ops --> workflows[Workflows]
-  ops --> products[Digital products]
+  strategy --> combine[+]
+  design --> combine
+  video --> combine
+  tools["Software and automation<br/>Technical capabilities"] --> combine
 
-  strategy --> outcome[Reliable go-to-market]
-  design --> outcome
-  video --> outcome
-  systems --> outcome
-  workflows --> outcome
-  products --> outcome
+  combine --> outcome["Creative and marketing operations<br/>Combined outcome"]
 ```
 
 | Layer | Role |
@@ -58,7 +48,7 @@ flowchart TB
 | **Strategy** | Creative direction, campaign concepts, messaging, and go-to-market planning |
 | **Design** | Brand systems, advertising creative, social frameworks, and campaign assets |
 | **Video** | Brand films, advertising creative, and short-form motion |
-| **Operations** | Automation, compliance, tracking, intake, routing, and reporting |
+| **Operations** | Software, automation, and tools to manage, validate, and deliver marketing work |
 
 ---
 
