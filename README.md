@@ -10,9 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/darhaiderimam?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"></a>
-  <a href="#-architecture"><img src="https://img.shields.io/badge/Architecture-How_it_works-0f766e?style=for-the-badge" alt="Architecture"></a>
-  <a href="#-tech-stack"><img src="https://img.shields.io/badge/Stack-Tools-555555?style=for-the-badge" alt="Stack"></a>
-  <a href="#-how-i-build"><img src="https://img.shields.io/badge/How_I_build-Process-24292f?style=for-the-badge" alt="How I build"></a>
+  <a href="#-architecture"><img src="https://img.shields.io/badge/Architecture-How_it_works-0f766e?style=for-the-badge" alt="Architecture"></a>  
   <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contact"></a>
 </p>
 
