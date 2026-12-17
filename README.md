@@ -5,24 +5,22 @@
 <h3 align="center">Creative Operator & Builder · AI Automation, Operations & Digital Marketing</h3>
 
 <p align="center">
-  I turn complex operations into working systems, workflows, and digital products — deterministic QA gates, tracking hygiene, lead routing, template compliance, and client reporting.
+  I turn complex operations into working systems, workflows, and digital products — deterministic QA gates, tracking hygiene, template compliance, and client reporting.
 </p>
 
 <p align="center">
-  <a href="#-featured-projects"><b>Projects</b></a> &nbsp;•&nbsp;
-  <a href="#-architecture"><b>Architecture</b></a> &nbsp;•&nbsp;
-  <a href="#-tech-stack"><b>Stack</b></a> &nbsp;•&nbsp;
-  <a href="#-how-i-build"><b>How I build</b></a> &nbsp;•&nbsp;
-  <a href="#-lets-connect"><b>Contact</b></a>
+  <a href="https://github.com/darhaiderimam?tab=repositories"><img src="https://img.shields.io/badge/Repos-Explore-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos"></a>
+  <a href="#-architecture"><img src="https://img.shields.io/badge/Architecture-How_it_works-0f766e?style=for-the-badge" alt="Architecture"></a>
+  <a href="#-tech-stack"><img src="https://img.shields.io/badge/Stack-Tools-555555?style=for-the-badge" alt="Stack"></a>
+  <a href="#-how-i-build"><img src="https://img.shields.io/badge/How_I_build-Process-24292f?style=for-the-badge" alt="How I build"></a>
+  <a href="#-lets-connect"><img src="https://img.shields.io/badge/Contact-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Contact"></a>
 </p>
 
 ---
 
 ## 👨‍💻 About me
 
-I'm Haider — I build **ops tools for performance marketing**: verification layers that run after generation, zero-login auditors on CSV exports, and intake/routing systems agencies can actually ship.
-
-Every project follows one rule: another operator can clone it, start with one command, and understand the workflow in five minutes.
+I'm Haider — Creative Operator & Builder behind [HYDAR](https://hydar.co/): **you brief, we build**. I turn marketing operations into systems that verify, route, and report — so creative work ships clean, fast, and on-brief.
 
 - 🎯 Deterministic gates for briefs, templates and tracking — not fuzzy LLM grading
 - 🐳 Packaged with **Docker Compose** (PHP-FPM, Nginx, Redis where needed)
@@ -31,66 +29,37 @@ Every project follows one rule: another operator can clone it, start with one co
 
 ---
 
-## 🚀 Featured Projects
-
-### 🛡️ BriefCheck &nbsp;`✅ Live`
-Deterministic quality gate for campaign assets against a brief. Returns **Pass / Fix / Block** with line-level findings — word counts, mandatory keywords, forbidden claims, disclaimers, and Meta-style personal-attribute flags.
-
-[**View project →**](https://github.com/darhaiderimam/briefcheck)
-
-**Stack:** `PHP` `Docker` `PHPUnit` `OpenAPI` `GitHub Actions`
-
-### 🔗 UTMKit &nbsp;`✅ Live`
-UTM / tracking link builder plus a Meta & Google Ads **CSV hygiene auditor**. Catches missing UTMs, broken naming conventions, empty final URLs and duplicate campaigns — with a prioritized fix list.
-
-[**View project →**](https://github.com/darhaiderimam/utmkit)
-
-**Stack:** `PHP` `Docker` `PHPUnit` `OpenAPI` `GitHub Actions`
-
-### 🚦 LeadRoute &nbsp;`✅ Live`
-Spam-safe lead intake that routes to CRM / webhook destinations. Honeypot, Redis rate limits, disposable-email blocklist, duplicate fingerprints, multi-destination routing and HMAC-signed deliveries.
-
-[**View project →**](https://github.com/darhaiderimam/leadroute)
-
-**Stack:** `PHP` `Redis` `Nginx` `Docker` `PHPUnit` `OpenAPI`
-
-### 📨 Template Guard &nbsp;`✅ Live`
-WhatsApp and email template compliance checker before you submit to Meta / ESP. Placeholder balance, spam phrases, CAPS ratio, opt-out language, length limits — verdict **Approve / Revise / Reject**.
-
-[**View project →**](https://github.com/darhaiderimam/template-guard)
-
-**Stack:** `PHP` `Docker` `PHPUnit` `OpenAPI` `GitHub Actions`
-
-### 📊 ReportPack &nbsp;`🚧 Shipping soon`
-Agency client reporting packager: drop in a performance CSV, get KPIs (CTR, CPC, CPA, ROAS), top/bottom campaigns and a downloadable **Markdown + HTML** report. Optional target CPA/ROAS flags. Repo goes live right after GitHub’s create-rate-limit clears.
-
-**Stack:** `PHP` `Docker` `PHPUnit` `OpenAPI` `GitHub Actions`
-
-### 📧 Email Validator API &nbsp;`✅ Live`
-Validates whether an email is real, risky or disposable before it hits your database — syntax, MX, disposable detection, Redis cache and rate limits.
-
-[**View project →**](https://github.com/darhaiderimam/email-validator)
-
-**Stack:** `PHP` `Redis` `Nginx` `Docker` `PHPUnit` `OpenAPI`
-
-### ⏱️ Pomodoro Timer &nbsp;`✅ Live`
-Focus timer with task list, session tracking, sound alerts and automatic dark mode.
-
-[**View project →**](https://github.com/darhaiderimam/pomodoro-timer)
-
----
-
 ## 🏗️ Architecture
 
-The setup I use as the base for these ops tools:
+How the work is structured — from [HYDAR](https://hydar.co/):
+
+> **Strategy decides what to make. Design gives it form. Video gives it motion.**  
+> Most briefs need one. Some need all three.
 
 ```mermaid
 flowchart LR
-  A[Operator / Agency tool] --> B[Nginx]
-  B --> C[PHP-FPM Application]
-  C --> D[(Redis / Files)]
-  F[GitHub Actions] -->|Run PHPUnit tests| C
+  B[You brief us] --> W[We build]
+  W --> S[Strategy]
+  W --> D[Design]
+  W --> V[Video]
+  S --> F[Finished work]
+  D --> F
+  V --> F
 ```
+
+| Layer | What it does |
+|---|---|
+| **Strategy** | Creative direction, campaign concepts, messaging and launch thinking — what is actually worth making before anyone opens a file |
+| **Design** | Campaign identities, ad creative, social systems, launch assets and brand applications that work across every placement |
+| **Video** | Brand films, launch films, advertising creative, short-form and motion — made to be watched to the end |
+
+**Delivery loop**
+
+1. **You brief us** — strategy, footage, brand guidelines; the clearer the brief, the faster we move  
+2. **We build it** — Focus (one capability), Build (campaigns/launches), or Partner (ongoing Strategy + Design + Video)  
+3. **You get finished work** — fast, consistent, built to your brief and deadline  
+
+Ops tooling I publish sits around that loop: brief QA, tracking hygiene, lead routing, template compliance, and client reporting — so creative output stays measurable and shippable.
 
 ---
 
