@@ -61,10 +61,8 @@ WhatsApp and email template compliance checker before you submit to Meta / ESP. 
 
 **Stack:** `PHP` `Docker` `PHPUnit` `OpenAPI` `GitHub Actions`
 
-### 📊 ReportPack &nbsp;`🚧 Shipping`
-Agency client reporting packager: drop in a performance CSV, get KPIs (CTR, CPC, CPA, ROAS), top/bottom campaigns and a downloadable **Markdown + HTML** report. Optional target CPA/ROAS flags.
-
-[**View project →**](https://github.com/darhaiderimam/reportpack)
+### 📊 ReportPack &nbsp;`🚧 Shipping soon`
+Agency client reporting packager: drop in a performance CSV, get KPIs (CTR, CPC, CPA, ROAS), top/bottom campaigns and a downloadable **Markdown + HTML** report. Optional target CPA/ROAS flags. Repo goes live right after GitHub’s create-rate-limit clears.
 
 **Stack:** `PHP` `Docker` `PHPUnit` `OpenAPI` `GitHub Actions`
 
